@@ -4,16 +4,16 @@ Below is the rough proposal for the mechanical aspect of the build. This was the
 
 # Design Process Overview
 
-### Structure:
+### Structure
 Lightweight PLA 3D printed see-through web-design cage encompasses the rubik's cube, with a hole in the center of each face for where the servo motors will go.
 There will be an armature piece on each face that directly connects from the servo output to the centerpiece of the rubik's cube face, either completely replacing the center piece or encompassing the center piece
 
-### Unique Adapters:
+### Unique Adapters
 An adapter will be designed and fabricated for the servo output, as well as an adapter for the centerpiece on each rubik's cube face. Purdue ECE did it by creating new center pieces that mounted to the rubik’s cube and also could mount to the armature.
 
-### Wire Routing:
+### Wire Routing
 The cage will have sides to which all the wires will be fastened
-### Potential issue(s):
+### Potential issue(s)
 The main issue I'm foreseeing with this design is figuring out the adapters and figuring out a way to make the rubik's cube easily removable from the cage.
 
 # V0 Adapter 
