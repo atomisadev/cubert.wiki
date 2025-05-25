@@ -2,7 +2,7 @@ Hey all, this is where I'll be documenting my progress on the design/fabrication
 
 Below is the rough proposal for the mechanical aspect of the build. This was the first step of the planning and is obviously very vague. But, here it is, to give you some context: 
 
-# Design & Process Overview
+# Design Process Overview
 
 ### Structure:
 Lightweight PLA 3D printed see-through web-design cage encompasses the rubik's cube, with a hole in the center of each face for where the servo motors will go.
